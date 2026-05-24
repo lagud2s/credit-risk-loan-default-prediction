@@ -1,0 +1,7 @@
+Actual_Default,Predicted_Default,default_probabilities,Risk_Tier
+0,0,4.182602991157713e-13,Low Risk
+0,0,1.0897790744435326e-50,Low Risk
+1,1,1.0,High Risk
+1,1,1.0,High Risk
+1,1,0.9999999999999787,High Risk
+0,0,2.4588095803647156e-64,Low Risk

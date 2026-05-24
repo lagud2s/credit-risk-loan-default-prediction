@@ -1,0 +1,8 @@
+Feature,Importance
+loan_amount,0.25242105263157893
+credit_utilization,0.2016083916083916
+credit_score,0.182987012987013
+debt_to_income,0.1517037037037037
+income,0.1354045954045954
+employment_years,0.07587524366471735
+missed_payments,0.0
